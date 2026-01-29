@@ -1,0 +1,1189 @@
+{
+    "type": "Scene",
+    "props": {
+        "width": 720,
+        "runtime": "PanelMain.js",
+        "height": 1280
+    },
+    "compId": 2,
+    "child": [
+        {
+            "type": "Image",
+            "props": {
+                "y": 128,
+                "x": 360,
+                "width": 720,
+                "top": 0,
+                "skin": "UIRes/image_Gradient.png",
+                "rotation": 180,
+                "centerX": 0,
+                "anchorY": 0.5,
+                "anchorX": 0.5,
+                "alpha": 0.6
+            },
+            "compId": 181
+        },
+        {
+            "type": "Image",
+            "props": {
+                "y": 1280,
+                "x": 360,
+                "width": 720,
+                "skin": "UIRes/image_Gradient.png",
+                "height": 622,
+                "centerX": 0,
+                "bottom": 0,
+                "anchorY": 1,
+                "anchorX": 0.5
+            },
+            "compId": 180
+        },
+        {
+            "type": "Button",
+            "props": {
+                "y": 877,
+                "x": 234,
+                "var": "gameStart",
+                "stateNum": 2,
+                "skin": "UIRes/button_play.png"
+            },
+            "compId": 121
+        },
+        {
+            "type": "Image",
+            "props": {
+                "y": 956,
+                "x": -354,
+                "skin": "UIRes/image_EditName.png",
+                "name": "EditName",
+                "anchorY": 0.5,
+                "anchorX": 0.5
+            },
+            "compId": 122,
+            "child": [
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 26,
+                        "x": 148,
+                        "width": 184,
+                        "visible": false,
+                        "valign": "middle",
+                        "text": "General",
+                        "height": 39,
+                        "fontSize": 25,
+                        "font": "SimHei",
+                        "color": "#ffffff",
+                        "anchorY": 0.5,
+                        "anchorX": 0.5,
+                        "align": "center"
+                    },
+                    "compId": 123
+                },
+                {
+                    "type": "TextInput",
+                    "props": {
+                        "y": 26,
+                        "x": 148,
+                        "width": 184,
+                        "var": "playerName",
+                        "valign": "middle",
+                        "promptColor": "#ffffff",
+                        "prompt": "General",
+                        "maxChars": 6,
+                        "height": 39,
+                        "fontSize": 25,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "anchorY": 0.5,
+                        "anchorX": 0.5,
+                        "align": "center"
+                    },
+                    "compId": 164
+                }
+            ]
+        },
+        {
+            "type": "Box",
+            "props": {
+                "y": 723,
+                "width": 503,
+                "name": "Upgrade",
+                "height": 213,
+                "centerX": 0,
+                "anchorY": 0.5,
+                "anchorX": 0.5
+            },
+            "compId": 148,
+            "child": [
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 154.60000000000002,
+                        "x": 78,
+                        "var": "barrackUpgrade",
+                        "width": 300,
+                        "stateNum": 2,
+                        "skin": "UIRes/button_upgrade01.png",
+                        "anchorY": 0.5,
+                        "anchorX": 0.5
+                    },
+                    "compId": 125,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 14,
+                                "x": 22,
+                                "visible": false,
+                                "skin": "UIRes/image_upgrade_icon.png"
+                            },
+                            "compId": 127
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 47,
+                                "x": 100,
+                                "var": "barrackFreeRoot",
+                                "skin": "UIRes/image_microapp.png",
+                                "scaleY": 1.2,
+                                "scaleX": 1.2,
+                                "name": "AD",
+                                "anchorY": 0.5,
+                                "anchorX": 0.5
+                            },
+                            "compId": 142
+                        },
+                        {
+                            "type": "Box",
+                            "props": {
+                                "y": 24,
+                                "x": 120,
+                                "var": "barrackCastRoot"
+                            },
+                            "compId": 176,
+                            "child": [
+                                {
+                                    "type": "UIView",
+                                    "props": {
+                                        "pageData": {
+                                            "type": "View",
+                                            "props": {
+                                                "width": 50,
+                                                "height": 50,
+                                                "name": "coin"
+                                            },
+                                            "compId": 2,
+                                            "child": [
+                                                {
+                                                    "type": "Image",
+                                                    "props": {
+                                                        "skin": "Coin/image_coin_0001.png",
+                                                        "name": "Coin"
+                                                    },
+                                                    "compId": 5
+                                                }
+                                            ],
+                                            "animations": [
+                                                {
+                                                    "nodes": [
+                                                        {
+                                                            "target": 5,
+                                                            "keyframes": {
+                                                                "x": [
+                                                                    {
+                                                                        "value": 0,
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": true,
+                                                                        "target": 5,
+                                                                        "key": "x",
+                                                                        "index": 0
+                                                                    }
+                                                                ],
+                                                                "skin": [
+                                                                    {
+                                                                        "value": "Coin/image_coin_0001.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 0
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0002.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 1
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0003.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 2
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0004.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 3
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0005.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 4
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0006.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 5
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0007.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 6
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0008.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 7
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0009.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 8
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0010.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 9
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0011.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 10
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0012.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 11
+                                                                    }
+                                                                ]
+                                                            }
+                                                        }
+                                                    ],
+                                                    "name": "ani1",
+                                                    "id": 1,
+                                                    "frameRate": 12,
+                                                    "action": 2
+                                                }
+                                            ],
+                                            "loadList": [
+                                                "Coin/image_coin_0001.png",
+                                                "Coin/image_coin_0002.png",
+                                                "Coin/image_coin_0003.png",
+                                                "Coin/image_coin_0004.png",
+                                                "Coin/image_coin_0005.png",
+                                                "Coin/image_coin_0006.png",
+                                                "Coin/image_coin_0007.png",
+                                                "Coin/image_coin_0008.png",
+                                                "Coin/image_coin_0009.png",
+                                                "Coin/image_coin_0010.png",
+                                                "Coin/image_coin_0011.png",
+                                                "Coin/image_coin_0012.png"
+                                            ],
+                                            "loadList3D": []
+                                        },
+                                        "name": "coin"
+                                    },
+                                    "compId": 175,
+                                    "child": [
+                                        {
+                                            "type": "Label",
+                                            "props": {
+                                                "y": 0,
+                                                "x": -103,
+                                                "width": 128,
+                                                "var": "barrackCast",
+                                                "text": "999",
+                                                "scaleY": 0.8,
+                                                "scaleX": 0.8,
+                                                "name": "Num",
+                                                "height": 58,
+                                                "font": "font01",
+                                                "align": "right"
+                                            },
+                                            "compId": 136
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 49,
+                                "x": 225,
+                                "skin": "UIRes/image_text_LeveUp.png",
+                                "scaleY": 1.25,
+                                "scaleX": 1.25,
+                                "anchorY": 0.5,
+                                "anchorX": 0.5
+                            },
+                            "compId": 187
+                        }
+                    ]
+                },
+                {
+                    "type": "Box",
+                    "props": {
+                        "y": 38.60000000000002,
+                        "width": 214,
+                        "height": 53
+                    },
+                    "compId": 135,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 26.5,
+                                "x": 107,
+                                "skin": "UIRes/image_upgrade_bar.png",
+                                "anchorY": 0.5,
+                                "anchorX": 0.5,
+                                "alpha": 0.4,
+                                "sizeGrid": "20,20,20,20"
+                            },
+                            "compId": 129
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 11.5,
+                                "x": 14,
+                                "width": 138,
+                                "skin": "UIRes/image_text_HouseLevel.png",
+                                "height": 31
+                            },
+                            "compId": 130,
+                            "child": [
+                                {
+                                    "type": "Label",
+                                    "props": {
+                                        "y": 1,
+                                        "x": 137,
+                                        "width": 128,
+                                        "var": "barrackLevel",
+                                        "text": "1",
+                                        "scaleY": 0.5,
+                                        "scaleX": 0.5,
+                                        "height": 58,
+                                        "font": "font01",
+                                        "align": "center"
+                                    },
+                                    "compId": 133
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 1.6000000000000227,
+                        "x": 73,
+                        "skin": "UIRes/image_text_CDTime.png"
+                    },
+                    "compId": 132,
+                    "child": [
+                        {
+                            "type": "Label",
+                            "props": {
+                                "y": 10,
+                                "x": -1,
+                                "width": 128,
+                                "var": "barrackCooldown",
+                                "text": "15",
+                                "scaleY": 0.4,
+                                "scaleX": 0.4,
+                                "pivotY": 29,
+                                "pivotX": 128,
+                                "height": 58,
+                                "font": "font01",
+                                "align": "right"
+                            },
+                            "compId": 134
+                        }
+                    ]
+                },
+                {
+                    "type": "Button",
+                    "props": {
+                        "y": 154.60000000000002,
+                        "x": 426,
+                        "var": "roleUpgrade",
+                        "stateNum": 2,
+                        "width": 300,
+                        "skin": "UIRes/button_upgrade02.png",
+                        "anchorY": 0.5,
+                        "anchorX": 0.5
+                    },
+                    "compId": 143,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 14,
+                                "x": 22,
+                                "visible": false,
+                                "skin": "UIRes/image_upgrade_icon.png"
+                            },
+                            "compId": 144
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 47,
+                                "x": 100,
+                                "var": "roleFreeRoot",
+                                "skin": "UIRes/image_microapp.png",
+                                "scaleY": 1.2,
+                                "scaleX": 1.2,
+                                "name": "AD",
+                                "anchorY": 0.5,
+                                "anchorX": 0.5
+                            },
+                            "compId": 147
+                        },
+                        {
+                            "type": "Box",
+                            "props": {
+                                "y": 24,
+                                "x": 120,
+                                "var": "roleCastRoot"
+                            },
+                            "compId": 177,
+                            "child": [
+                                {
+                                    "type": "UIView",
+                                    "props": {
+                                        "pageData": {
+                                            "type": "View",
+                                            "props": {
+                                                "width": 50,
+                                                "height": 50,
+                                                "name": "coin"
+                                            },
+                                            "compId": 2,
+                                            "child": [
+                                                {
+                                                    "type": "Image",
+                                                    "props": {
+                                                        "skin": "Coin/image_coin_0001.png",
+                                                        "name": "Coin"
+                                                    },
+                                                    "compId": 5
+                                                }
+                                            ],
+                                            "animations": [
+                                                {
+                                                    "nodes": [
+                                                        {
+                                                            "target": 5,
+                                                            "keyframes": {
+                                                                "x": [
+                                                                    {
+                                                                        "value": 0,
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": true,
+                                                                        "target": 5,
+                                                                        "key": "x",
+                                                                        "index": 0
+                                                                    }
+                                                                ],
+                                                                "skin": [
+                                                                    {
+                                                                        "value": "Coin/image_coin_0001.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 0
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0002.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 1
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0003.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 2
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0004.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 3
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0005.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 4
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0006.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 5
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0007.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 6
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0008.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 7
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0009.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 8
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0010.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 9
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0011.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 10
+                                                                    },
+                                                                    {
+                                                                        "value": "Coin/image_coin_0012.png",
+                                                                        "tweenMethod": "linearNone",
+                                                                        "tween": false,
+                                                                        "target": 5,
+                                                                        "key": "skin",
+                                                                        "index": 11
+                                                                    }
+                                                                ]
+                                                            }
+                                                        }
+                                                    ],
+                                                    "name": "ani1",
+                                                    "id": 1,
+                                                    "frameRate": 12,
+                                                    "action": 2
+                                                }
+                                            ],
+                                            "loadList": [
+                                                "Coin/image_coin_0001.png",
+                                                "Coin/image_coin_0002.png",
+                                                "Coin/image_coin_0003.png",
+                                                "Coin/image_coin_0004.png",
+                                                "Coin/image_coin_0005.png",
+                                                "Coin/image_coin_0006.png",
+                                                "Coin/image_coin_0007.png",
+                                                "Coin/image_coin_0008.png",
+                                                "Coin/image_coin_0009.png",
+                                                "Coin/image_coin_0010.png",
+                                                "Coin/image_coin_0011.png",
+                                                "Coin/image_coin_0012.png"
+                                            ],
+                                            "loadList3D": []
+                                        },
+                                        "name": "coin"
+                                    },
+                                    "compId": 178,
+                                    "child": [
+                                        {
+                                            "type": "Label",
+                                            "props": {
+                                                "y": 0,
+                                                "x": -103,
+                                                "width": 128,
+                                                "var": "roleCountCast",
+                                                "text": "999",
+                                                "scaleY": 0.8,
+                                                "scaleX": 0.8,
+                                                "name": "Num",
+                                                "height": 58,
+                                                "font": "font01",
+                                                "align": "right"
+                                            },
+                                            "compId": 179
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 49,
+                                "x": 225,
+                                "skin": "UIRes/image_text_LeveUp.png",
+                                "scaleY": 1.25,
+                                "scaleX": 1.25,
+                                "anchorY": 0.5,
+                                "anchorX": 0.5
+                            },
+                            "compId": 186
+                        }
+                    ]
+                },
+                {
+                    "type": "Box",
+                    "props": {
+                        "y": 38.60000000000002,
+                        "x": 290,
+                        "width": 214,
+                        "height": 53
+                    },
+                    "compId": 138,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 26.5,
+                                "x": 107,
+                                "skin": "UIRes/image_upgrade_bar.png",
+                                "anchorY": 0.5,
+                                "anchorX": 0.5,
+                                "alpha": 0.4,
+                                "sizeGrid": "20,20,20,20"
+                            },
+                            "compId": 139
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 11.5,
+                                "x": 14,
+                                "width": 138,
+                                "skin": "UIRes/image_text_population.png",
+                                "height": 31
+                            },
+                            "compId": 140,
+                            "child": [
+                                {
+                                    "type": "Label",
+                                    "props": {
+                                        "y": 1,
+                                        "x": 137,
+                                        "width": 128,
+                                        "var": "roleCountLabel",
+                                        "text": "4",
+                                        "scaleY": 0.5,
+                                        "scaleX": 0.5,
+                                        "height": 58,
+                                        "font": "font01",
+                                        "align": "center"
+                                    },
+                                    "compId": 141
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "Box",
+                    "props": {
+                        "y": 182,
+                        "x": 428,
+                        "var": "fingerRoot"
+                    },
+                    "compId": 185,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "skin": "UIRes/image_guide_hand.png",
+                                "scaleY": 0.9400000000000001,
+                                "scaleX": 0.9400000000000001
+                            },
+                            "compId": 184
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "Box",
+            "props": {
+                "y": 103,
+                "x": 360,
+                "name": "LevelBar",
+                "anchorX": 0.5
+            },
+            "compId": 161,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "skin": "UIRes/image_LevelBar01.png",
+                        "name": "BG"
+                    },
+                    "compId": 151
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 5,
+                        "x": 10,
+                        "var": "levelBar",
+                        "skin": "UIRes/image_LevelBar02.png",
+                        "name": "Loding"
+                    },
+                    "compId": 152
+                },
+                {
+                    "type": "Box",
+                    "props": {
+                        "y": 2,
+                        "x": 59
+                    },
+                    "compId": 160,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "skin": "UIRes/image_LevelBar03.png"
+                            },
+                            "compId": 153
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 1,
+                                "x": 58,
+                                "skin": "UIRes/image_LevelBar03.png"
+                            },
+                            "compId": 154
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 1,
+                                "x": 114,
+                                "skin": "UIRes/image_LevelBar03.png"
+                            },
+                            "compId": 158
+                        },
+                        {
+                            "type": "Image",
+                            "props": {
+                                "y": 1,
+                                "x": 170,
+                                "skin": "UIRes/image_LevelBar03.png"
+                            },
+                            "compId": 159
+                        }
+                    ]
+                },
+                {
+                    "type": "Image",
+                    "props": {
+                        "y": 73,
+                        "x": 134,
+                        "skin": "UIRes/image_text_level.png",
+                        "scaleY": 0.6,
+                        "scaleX": 0.6,
+                        "name": "Level",
+                        "anchorY": 0.5,
+                        "anchorX": 0.5
+                    },
+                    "compId": 149,
+                    "child": [
+                        {
+                            "type": "Label",
+                            "props": {
+                                "y": 6,
+                                "x": 205,
+                                "width": 128,
+                                "var": "levelLabel",
+                                "text": "1",
+                                "scaleY": 1.2,
+                                "scaleX": 1.2,
+                                "name": "Num",
+                                "height": 58,
+                                "font": "font01",
+                                "align": "left"
+                            },
+                            "compId": 150
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "UIView",
+            "props": {
+                "pageData": {
+                    "type": "View",
+                    "props": {
+                        "width": 50,
+                        "height": 50,
+                        "top": 80,
+                        "name": "Coin",
+                        "left": 30
+                    },
+                    "compId": 2,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "skin": "Coin/image_coin_0001.png",
+                                "name": "Coin"
+                            },
+                            "compId": 5
+                        }
+                    ],
+                    "animations": [
+                        {
+                            "nodes": [
+                                {
+                                    "target": 5,
+                                    "keyframes": {
+                                        "x": [
+                                            {
+                                                "value": 0,
+                                                "tweenMethod": "linearNone",
+                                                "tween": true,
+                                                "target": 5,
+                                                "key": "x",
+                                                "index": 0
+                                            }
+                                        ],
+                                        "skin": [
+                                            {
+                                                "value": "Coin/image_coin_0001.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 0
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0002.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 1
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0003.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 2
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0004.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 3
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0005.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 4
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0006.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 5
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0007.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 6
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0008.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 7
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0009.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 8
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0010.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 9
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0011.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 10
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0012.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 11
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            "name": "ani1",
+                            "id": 1,
+                            "frameRate": 12,
+                            "action": 2
+                        }
+                    ],
+                    "loadList": [
+                        "Coin/image_coin_0001.png",
+                        "Coin/image_coin_0002.png",
+                        "Coin/image_coin_0003.png",
+                        "Coin/image_coin_0004.png",
+                        "Coin/image_coin_0005.png",
+                        "Coin/image_coin_0006.png",
+                        "Coin/image_coin_0007.png",
+                        "Coin/image_coin_0008.png",
+                        "Coin/image_coin_0009.png",
+                        "Coin/image_coin_0010.png",
+                        "Coin/image_coin_0011.png",
+                        "Coin/image_coin_0012.png"
+                    ],
+                    "loadList3D": []
+                },
+                "name": "Coin"
+            },
+            "compId": 170,
+            "child": [
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 4,
+                        "x": 49,
+                        "width": 173,
+                        "var": "goldLabel",
+                        "text": "100",
+                        "scaleY": 0.7,
+                        "scaleX": 0.7,
+                        "name": "Num",
+                        "height": 58,
+                        "font": "font01",
+                        "align": "left"
+                    },
+                    "compId": 163
+                }
+            ]
+        },
+        {
+            "type": "Box",
+            "props": {
+                "var": "loadMesk",
+                "top": 0,
+                "left": 0
+            },
+            "compId": 182,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "skin": "UIRes/image_Cover.jpg"
+                    },
+                    "compId": 183
+                }
+            ]
+        }
+    ],
+    "animations": [
+        {
+            "nodes": [
+                {
+                    "target": 184,
+                    "keyframes": {
+                        "scaleY": [
+                            {
+                                "value": 1,
+                                "tweenMethod": "linearNone",
+                                "tween": true,
+                                "target": 184,
+                                "key": "scaleY",
+                                "index": 0
+                            },
+                            {
+                                "value": 0.8,
+                                "tweenMethod": "linearNone",
+                                "tween": true,
+                                "target": 184,
+                                "key": "scaleY",
+                                "index": 10
+                            },
+                            {
+                                "value": 1,
+                                "tweenMethod": "linearNone",
+                                "tween": true,
+                                "target": 184,
+                                "key": "scaleY",
+                                "index": 20
+                            }
+                        ],
+                        "scaleX": [
+                            {
+                                "value": 1,
+                                "tweenMethod": "linearNone",
+                                "tween": true,
+                                "target": 184,
+                                "key": "scaleX",
+                                "index": 0
+                            },
+                            {
+                                "value": 0.8,
+                                "tweenMethod": "linearNone",
+                                "tween": true,
+                                "target": 184,
+                                "key": "scaleX",
+                                "index": 10
+                            },
+                            {
+                                "value": 1,
+                                "tweenMethod": "linearNone",
+                                "tween": true,
+                                "target": 184,
+                                "key": "scaleX",
+                                "index": 20
+                            }
+                        ]
+                    }
+                },
+                {
+                    "target": 170,
+                    "keyframes": {
+                        "top": [
+                            {
+                                "value": 90,
+                                "tweenMethod": "linearNone",
+                                "tween": true,
+                                "target": 170,
+                                "key": "top",
+                                "index": 0
+                            }
+                        ]
+                    }
+                }
+            ],
+            "name": "hand",
+            "id": 1,
+            "frameRate": 24,
+            "action": 2
+        }
+    ],
+    "loadList": [
+        "UIRes/image_Gradient.png",
+        "UIRes/button_play.png",
+        "UIRes/image_EditName.png",
+        "UIRes/button_upgrade01.png",
+        "UIRes/image_upgrade_icon.png",
+        "UIRes/image_microapp.png",
+        "UIPanel/Coin.scene",
+        "UIRes/image_text_LeveUp.png",
+        "UIRes/image_upgrade_bar.png",
+        "UIRes/image_text_HouseLevel.png",
+        "UIRes/image_text_CDTime.png",
+        "UIRes/button_upgrade02.png",
+        "UIRes/image_text_population.png",
+        "UIRes/image_guide_hand.png",
+        "UIRes/image_LevelBar01.png",
+        "UIRes/image_LevelBar02.png",
+        "UIRes/image_LevelBar03.png",
+        "UIRes/image_text_level.png",
+        "UIRes/image_Cover.jpg"
+    ],
+    "loadList3D": []
+}

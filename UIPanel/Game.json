@@ -1,0 +1,672 @@
+{
+    "type": "Scene",
+    "props": {
+        "width": 720,
+        "runtime": "PanelGame.js",
+        "height": 1280
+    },
+    "compId": 2,
+    "child": [
+        {
+            "type": "Box",
+            "props": {
+                "y": 143,
+                "width": 150,
+                "var": "rankRoot1",
+                "right": 0,
+                "height": 28,
+                "anchorX": 1
+            },
+            "compId": 110,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "x": 150,
+                        "width": 150,
+                        "skin": "UIRes/image_Color01_03.png",
+                        "name": "bg",
+                        "height": 28,
+                        "anchorX": 1,
+                        "alpha": 0.8
+                    },
+                    "compId": 106
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 1,
+                        "width": 28,
+                        "valign": "middle",
+                        "text": "1)",
+                        "name": "rankLabel",
+                        "height": 25,
+                        "fontSize": 25,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 107
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 1,
+                        "x": 24,
+                        "width": 45,
+                        "valign": "middle",
+                        "text": "250",
+                        "name": "roleCountLabel",
+                        "height": 25,
+                        "fontSize": 25,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 108
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 2,
+                        "x": 67,
+                        "width": 45,
+                        "valign": "middle",
+                        "text": "我名字很长啊",
+                        "name": "roleName",
+                        "height": 25,
+                        "fontSize": 18,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 109
+                }
+            ]
+        },
+        {
+            "type": "Box",
+            "props": {
+                "y": 176,
+                "width": 150,
+                "var": "rankRoot2",
+                "right": 0,
+                "height": 28,
+                "anchorX": 1
+            },
+            "compId": 111,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "x": 150,
+                        "width": 150,
+                        "skin": "UIRes/image_Color01_03.png",
+                        "name": "bg",
+                        "height": 28,
+                        "anchorX": 1,
+                        "alpha": 0.8
+                    },
+                    "compId": 112
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 1,
+                        "width": 28,
+                        "valign": "middle",
+                        "text": "2)",
+                        "name": "rankLabel",
+                        "height": 25,
+                        "fontSize": 25,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 113
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 1,
+                        "x": 24,
+                        "width": 45,
+                        "valign": "middle",
+                        "text": "250",
+                        "name": "roleCountLabel",
+                        "height": 25,
+                        "fontSize": 25,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 114
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 2,
+                        "x": 67,
+                        "width": 45,
+                        "valign": "middle",
+                        "text": "我名字很长啊",
+                        "name": "roleName",
+                        "height": 25,
+                        "fontSize": 18,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 115
+                }
+            ]
+        },
+        {
+            "type": "Box",
+            "props": {
+                "y": 209,
+                "width": 150,
+                "var": "rankRoot3",
+                "right": 0,
+                "height": 28,
+                "anchorX": 1
+            },
+            "compId": 116,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "x": 150,
+                        "width": 150,
+                        "skin": "UIRes/image_Color01_03.png",
+                        "name": "bg",
+                        "height": 28,
+                        "anchorX": 1,
+                        "alpha": 0.8
+                    },
+                    "compId": 117
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 1,
+                        "width": 28,
+                        "valign": "middle",
+                        "text": "3)",
+                        "name": "rankLabel",
+                        "height": 25,
+                        "fontSize": 25,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 118
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 1,
+                        "x": 24,
+                        "width": 45,
+                        "valign": "middle",
+                        "text": "250",
+                        "name": "roleCountLabel",
+                        "height": 25,
+                        "fontSize": 25,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 119
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 2,
+                        "x": 67,
+                        "width": 45,
+                        "valign": "middle",
+                        "text": "我名字很长啊",
+                        "name": "roleName",
+                        "height": 25,
+                        "fontSize": 18,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 120
+                }
+            ]
+        },
+        {
+            "type": "Box",
+            "props": {
+                "y": 262,
+                "width": 150,
+                "var": "rankRoot4",
+                "right": 0,
+                "height": 28,
+                "anchorX": 1
+            },
+            "compId": 121,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "x": 150,
+                        "width": 150,
+                        "skin": "UIRes/image_Color01_03.png",
+                        "name": "bg",
+                        "height": 28,
+                        "anchorX": 1,
+                        "alpha": 0.8
+                    },
+                    "compId": 122
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 1,
+                        "width": 28,
+                        "valign": "middle",
+                        "text": "1)",
+                        "name": "rankLabel",
+                        "height": 25,
+                        "fontSize": 25,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 123
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 1,
+                        "x": 24,
+                        "width": 45,
+                        "valign": "middle",
+                        "text": "250",
+                        "name": "roleCountLabel",
+                        "height": 25,
+                        "fontSize": 25,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 124
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 2,
+                        "x": 67,
+                        "width": 45,
+                        "valign": "middle",
+                        "text": "我名字很长啊",
+                        "name": "roleName",
+                        "height": 25,
+                        "fontSize": 18,
+                        "font": "Microsoft YaHei",
+                        "color": "#ffffff",
+                        "align": "center"
+                    },
+                    "compId": 125
+                }
+            ]
+        },
+        {
+            "type": "Box",
+            "props": {
+                "width": 134,
+                "top": 150,
+                "left": 17,
+                "height": 66
+            },
+            "compId": 129,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "width": 133,
+                        "skin": "UIRes/image_Black.png",
+                        "height": 66,
+                        "alpha": 0.5
+                    },
+                    "compId": 126
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 33,
+                        "x": 66,
+                        "width": 128,
+                        "var": "gameTimeLabel",
+                        "text": "0:15",
+                        "scaleY": 0.75,
+                        "scaleX": 0.75,
+                        "name": "Num",
+                        "height": 58,
+                        "font": "font01",
+                        "anchorY": 0.5,
+                        "anchorX": 0.5,
+                        "align": "center"
+                    },
+                    "compId": 127
+                }
+            ]
+        },
+        {
+            "type": "UIView",
+            "props": {
+                "pageData": {
+                    "type": "View",
+                    "props": {
+                        "width": 50,
+                        "height": 50,
+                        "x": 0,
+                        "top": 80,
+                        "name": "Coin",
+                        "left": 30
+                    },
+                    "compId": 2,
+                    "child": [
+                        {
+                            "type": "Image",
+                            "props": {
+                                "skin": "Coin/image_coin_0001.png",
+                                "name": "Coin"
+                            },
+                            "compId": 5
+                        }
+                    ],
+                    "animations": [
+                        {
+                            "nodes": [
+                                {
+                                    "target": 5,
+                                    "keyframes": {
+                                        "x": [
+                                            {
+                                                "value": 0,
+                                                "tweenMethod": "linearNone",
+                                                "tween": true,
+                                                "target": 5,
+                                                "key": "x",
+                                                "index": 0
+                                            }
+                                        ],
+                                        "skin": [
+                                            {
+                                                "value": "Coin/image_coin_0001.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 0
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0002.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 1
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0003.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 2
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0004.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 3
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0005.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 4
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0006.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 5
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0007.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 6
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0008.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 7
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0009.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 8
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0010.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 9
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0011.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 10
+                                            },
+                                            {
+                                                "value": "Coin/image_coin_0012.png",
+                                                "tweenMethod": "linearNone",
+                                                "tween": false,
+                                                "target": 5,
+                                                "key": "skin",
+                                                "index": 11
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            "name": "ani1",
+                            "id": 1,
+                            "frameRate": 12,
+                            "action": 2
+                        }
+                    ],
+                    "loadList": [
+                        "Coin/image_coin_0001.png",
+                        "Coin/image_coin_0002.png",
+                        "Coin/image_coin_0003.png",
+                        "Coin/image_coin_0004.png",
+                        "Coin/image_coin_0005.png",
+                        "Coin/image_coin_0006.png",
+                        "Coin/image_coin_0007.png",
+                        "Coin/image_coin_0008.png",
+                        "Coin/image_coin_0009.png",
+                        "Coin/image_coin_0010.png",
+                        "Coin/image_coin_0011.png",
+                        "Coin/image_coin_0012.png"
+                    ],
+                    "loadList3D": []
+                },
+                "name": "Coin"
+            },
+            "compId": 130,
+            "child": [
+                {
+                    "type": "Label",
+                    "props": {
+                        "y": 4,
+                        "x": 49,
+                        "width": 173,
+                        "var": "goldLabel",
+                        "text": "100",
+                        "scaleY": 0.7,
+                        "scaleX": 0.7,
+                        "name": "Num",
+                        "height": 58,
+                        "font": "font01",
+                        "align": "left"
+                    },
+                    "compId": 131
+                }
+            ]
+        },
+        {
+            "type": "Box",
+            "props": {
+                "var": "gameRoleMapRoot",
+                "mouseThrough": true
+            },
+            "compId": 132
+        },
+        {
+            "type": "Box",
+            "props": {
+                "y": 0,
+                "x": 0,
+                "var": "loadMesk",
+                "top": 0,
+                "left": 0
+            },
+            "compId": 136,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "skin": "UIRes/image_Cover.jpg"
+                    },
+                    "compId": 137
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "props": {
+                "y": 318,
+                "x": -517,
+                "width": 106,
+                "visible": false,
+                "var": "HuTuiPanel",
+                "skin": "ADRes/hutiao.png",
+                "height": 125
+            },
+            "compId": 138,
+            "child": [
+                {
+                    "type": "Image",
+                    "props": {
+                        "width": 90,
+                        "skin": "ADRes/hutiao.png",
+                        "name": "icon",
+                        "height": 90,
+                        "centerY": -12,
+                        "centerX": 0,
+                        "anchorY": 0.5,
+                        "anchorX": 0.5
+                    },
+                    "compId": 139
+                },
+                {
+                    "type": "Label",
+                    "props": {
+                        "width": 85,
+                        "valign": "middle",
+                        "text": "快递小哥模拟",
+                        "overflow": "scroll",
+                        "name": "name",
+                        "height": 23,
+                        "fontSize": 12,
+                        "color": "#ffffff",
+                        "centerY": 48,
+                        "centerX": 0,
+                        "bold": true,
+                        "align": "center"
+                    },
+                    "compId": 140
+                }
+            ]
+        }
+    ],
+    "animations": [
+        {
+            "nodes": [
+                {
+                    "target": 75,
+                    "keyframes": {
+                        "x": [
+                            {
+                                "value": -240,
+                                "tweenMethod": "linearNone",
+                                "tween": true,
+                                "target": 75,
+                                "label": null,
+                                "key": "x",
+                                "index": 0
+                            },
+                            {
+                                "value": -240,
+                                "tweenMethod": "circOut",
+                                "tween": true,
+                                "target": 75,
+                                "key": "x",
+                                "index": 50
+                            },
+                            {
+                                "value": -1,
+                                "tweenMethod": "linearNone",
+                                "tween": true,
+                                "target": 75,
+                                "label": null,
+                                "key": "x",
+                                "index": 70
+                            }
+                        ]
+                    }
+                }
+            ],
+            "name": "ani1",
+            "id": 1,
+            "frameRate": 24,
+            "action": 1
+        }
+    ],
+    "loadList": [
+        "UIRes/image_Color01_03.png",
+        "UIRes/image_Black.png",
+        "UIPanel/Coin.scene",
+        "UIRes/image_Cover.jpg",
+        "ADRes/hutiao.png"
+    ],
+    "loadList3D": []
+}
